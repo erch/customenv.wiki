@@ -1,13 +1,15 @@
 Welcome to the customenv wiki!
 
 Idea:
-- windows bootstrap with a power shell script that install chocolatey + cygwin with chocolatey and set up cygwin env
-- then common bootstraps:
-   * Setup 
-   * security
-   * emacs
-   * Java
-   * VMs: virtual box, vagrant + docker.
+   - windows bootstrap with a power shell script that install chocolatey + minimal cygwin with chocolatey and set up cygwin env
+   - idem for linux to have a first setup for user creation and basic setup
+   - then common bootstraps:
+      * Setup 
+         * Install required packages for cygwin and linux , need python and cheetah, wget
+      * security
+      * emacs
+      * Java
+      * VMs: virtual box, vagrant + docker.
 
    
 
